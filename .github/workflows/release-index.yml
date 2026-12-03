@@ -1,0 +1,30 @@
+name: Refresh download index
+on:
+  release:
+    types: [published, edited, deleted, released, unpublished]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release-readme
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Read published releases and update the version table
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/releases.json"
+          python3 .github/update_index.py "$RUNNER_TEMP/releases.json"
+          if ! git diff --quiet -- README.md; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add README.md
+            git commit -m 'Refresh Windows download index'
+            git push origin HEAD:main
+          fi

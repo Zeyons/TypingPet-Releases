@@ -2,6 +2,9 @@ name: Refresh download index
 on:
   release:
     types: [published, edited, deleted, released, unpublished]
+  push:
+    branches: [main]
+    paths: ['.github/update_index.py', '.github/workflows/release-index.yml']
   workflow_dispatch:
 permissions:
   contents: write

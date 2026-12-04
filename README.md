@@ -11,6 +11,7 @@ TypingPet 是一款会跟着键盘敲击动爪、回应鼠标互动的 Windows �
 <!-- versions:start -->
 | 版本 | Windows x64 | 更新说明 |
 | --- | --- | --- |
+| v0.0.6 | [下载 ZIP](https://github.com/Zeyons/TypingPet-Releases/releases/download/v0.0.6/TypingPet-v0.0.6-windows-x64.zip) | [查看更新](https://github.com/Zeyons/TypingPet-Releases/releases/tag/v0.0.6) |
 | v0.0.5 | [下载 ZIP](https://github.com/Zeyons/TypingPet-Releases/releases/download/v0.0.5/TypingPet-v0.0.5-windows-x64.zip) | [查看更新](https://github.com/Zeyons/TypingPet-Releases/releases/tag/v0.0.5) |
 | v0.0.4 | [下载 ZIP](https://github.com/Zeyons/TypingPet-Releases/releases/download/v0.0.4/TypingPet-v0.0.4-windows-x64.zip) | [查看更新](https://github.com/Zeyons/TypingPet-Releases/releases/tag/v0.0.4) |
 | v0.0.3 | [下载 ZIP](https://github.com/Zeyons/TypingPet-Releases/releases/download/v0.0.3/TypingPet-v0.0.3-windows-x64.zip) | [查看更新](https://github.com/Zeyons/TypingPet-Releases/releases/tag/v0.0.3) |
